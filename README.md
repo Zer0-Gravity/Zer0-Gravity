@@ -21,3 +21,5 @@ I am a junior full-stack developer who likes building apps and designing ui.
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
   
 </div>
+
+![Snake animation](https://raw.githubusercontent.com/Zer0-Gravity/Zer0-Gravity/output/snake.svg)

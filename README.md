@@ -1,5 +1,10 @@
 
+<div align="center">
+  
 ## About Me
+  
+</div>
+
 ### Hi, I'm Ahmad Muslikhul Imam 👋
 
 I am a junior full-stack developer who likes building apps and designing ui.
@@ -22,4 +27,57 @@ I am a junior full-stack developer who likes building apps and designing ui.
   
 </div>
 
+
+<br/>
+<div align="center">
+
+## Featured Projects
+
+<div align="left">
+  
+### Mercurio
+[Repo](https://github.com/Zer0-Gravity/invoice-and-client-manager) · [Live demo](https://mercurio-invoces-clients.vercel.app/)
+<details>
+  <summary>What it does?</summary>
+
+  Manage your clients and invoices for your personal business, and track your income to see how your business grows
+
+    
+  | Stack | Database/ORM | Library |
+  | ------ | ------ | ------ |
+  | Next.Js, Tailwind, PostgreSQL | Neon Database, Prisma ORM | Better Auth, Lucide Icons, motion |
+  
+</details>
+
+
+### Votify
+[Votify](https://votify-app-three.vercel.app/) · [Live demo](https://github.com/Zer0-Gravity/feedback-management)
+<details>
+  <summary>What it does?</summary>
+
+  Votify is a multi-tenant discussion platform like Reddit, where you discuss ideas, suggestions, or bug reports. Then you can vote on the post to push it to the roadmap
+  
+  | Stack | Database/ORM | Library |
+  | ------ | ------ | ------ |
+  | Next.Js, Tailwind, PostgreSQL | Neon Database, Prisma ORM | Better Auth, TipTap, Lucide icons, motion |
+  
+</details>
+
+
+### MyKanban
+[MyKanban](repo-link) · [Live demo](https://my-kanban-brown.vercel.app/)
+<details>
+  <summary>What it does?</summary>
+
+  MyKanban is an offline task management tool using localStorage. You can drag and drop tasks, set a deadline, and track your progression
+  
+  | Stack | Database/ORM | Library |
+  | ------ | ------ | ------ |
+  | React.js, Tailwind, PostgreSQL | Dexie.js | dnd-kit, Lucide icons, motion |
+  
+</details>
+  
+
+<br/>
 ![Snake animation](https://raw.githubusercontent.com/Zer0-Gravity/Zer0-Gravity/output/snake.svg)
+<br/>
